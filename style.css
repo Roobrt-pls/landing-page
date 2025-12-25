@@ -1,0 +1,59 @@
+body {
+    display: flex;
+    flex-direction: row;
+}
+
+.header {
+    background-color: rgb(42, 42, 92);
+    flex-grow: 1;
+}
+
+.top-header {
+    display: flex;
+    height: 70px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img {
+    max-width: 60px;
+    max-height: 60px;
+    padding-left: 16px;
+}
+
+ul {
+    margin: 0;
+}
+li {
+    display: inline-flex;
+    list-style-type: none;
+    text-decoration: none;
+    padding: 16px;
+    color: white;
+}
+
+.bottom-header {
+
+
+}
+
+.information {
+    color: white;
+
+}
+
+.quote {
+    color: gray;
+
+}
+
+.sign-up {
+    color: white;
+
+}
+
+.footer {
+    color: rgb(30, 30, 62);
+
+
+}
