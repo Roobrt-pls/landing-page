@@ -16,7 +16,7 @@ h1 {
     width: 400px
 }
 
-/* Header */
+    /* Header */
 
 
 .header {
@@ -96,7 +96,7 @@ a {
         font-size: 24px;
 }
 
-/* Information */
+    /* Information */
 
 
 .information {
@@ -118,7 +118,7 @@ a {
     max-width: 200px;
 }
 
-/* Quote */
+    /* Quote */
 
 .quote {
     background-color: rgb(197, 197, 197);
@@ -139,13 +139,45 @@ a {
 #chatgpt {
     font-style: normal;
 }
+
+    /* Sign up */
+
 .sign-up {
     background-color: white;
     color: rgb(42, 42, 92);
+}
+
+.sign-up-text {
+    font-size: 24px;
+    width: 800px;
+    margin-bottom: 48px;
+}
+
+.email {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 16px;
+    margin-bottom: 36px;
+    padding-right: 100px;
+}
+
+.button {
 
 }
+
+
+
+
+    /* Footer */
 
 .footer {
     background-color: rgb(42, 42, 92);
     color: white;
+    text-align: center;
+    font-size: 18px;
+
 }
+
+
+
